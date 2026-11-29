@@ -1,0 +1,26 @@
+# Raw dataset: downloaded by the notebook from PhysioNet, not redistributed here
+data/EMG_Data/
+data/subject-info.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Notebook by-products
+emg_tinyml_outputs.zip
+
+# ESP-IDF build products (firmware/esp-idf/.gitignore also covers build/ and sdkconfig.*)
+firmware/esp-idf/build/
+firmware/esp-idf/managed_components/
+firmware/esp-idf/emg_host_test
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Never commit secrets
+.env

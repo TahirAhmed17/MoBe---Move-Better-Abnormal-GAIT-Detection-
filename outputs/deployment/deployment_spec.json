@@ -1,0 +1,55 @@
+{
+  "model_file": "emg_autoencoder_int8.tflite",
+  "ops": [
+    "CONV_2D",
+    "FULLY_CONNECTED",
+    "RESHAPE",
+    "TRANSPOSE_CONV"
+  ],
+  "input": {
+    "name": "emg_window",
+    "dtype": "int8",
+    "shape": [
+      1,
+      32,
+      3
+    ],
+    "channel_order": [
+      "CH1 R-TA",
+      "CH2 R-GM",
+      "CH3 L-TA"
+    ],
+    "scale": 0.02005460299551487,
+    "zero_point": 4,
+    "meaning": "ln(clip(MAV / calibration_mean, 0.05, 20.0)), oldest sample first"
+  },
+  "output": {
+    "dtype": "int8",
+    "shape": [
+      1,
+      32,
+      3
+    ],
+    "scale": 0.01523206289857626,
+    "zero_point": 3,
+    "meaning": "reconstruction of the input window"
+  },
+  "preprocessing": {
+    "device_fs_hz": 500.0,
+    "highpass_hz": 20.0,
+    "mav_block": 31,
+    "mav_fs_hz": 16.129032258064516,
+    "dataset_fs_hz": 16.04938271604976,
+    "calibration_seconds": 20.0,
+    "ratio_min": 0.05,
+    "ratio_max": 20.0,
+    "window": 32,
+    "step": 8
+  },
+  "decision": {
+    "error": "mean squared error over the 96 dequantised values",
+    "threshold_int8_model": 0.546828031539917,
+    "threshold_float_model": 0.547026515007019,
+    "rule": "error > threshold -> Anomalous"
+  }
+}
