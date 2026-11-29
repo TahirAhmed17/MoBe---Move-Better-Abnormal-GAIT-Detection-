@@ -1,0 +1,62 @@
+esptool.py v4.14.0
+Serial port /dev/cu.usbmodem101
+Connecting....
+Chip is ESP32-C6FH4 (QFN32) (revision v0.1)
+Features: Wi-Fi 6, BT 5 (LE), IEEE802.15.4, Single Core + LP Core, 160MHz, Embedded Flash 4MB
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: [REDACTED]
+BASE MAC: [REDACTED]
+MAC_EXT: ff:fe
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000c9fff...
+SHA digest in image updated
+Compressed 21728 bytes to 13103...
+Writing at 0x00000000... (100 %)
+Wrote 21728 bytes (13103 compressed) at 0x00000000 in 0.3 seconds (effective 550.0 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 423.7 kbit/s)...
+Hash of data verified.
+Compressed 759600 bytes to 446671...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001c8d4... (7 %)
+Writing at 0x00025967... (10 %)
+Writing at 0x0002c696... (14 %)
+Writing at 0x000316ea... (17 %)
+Writing at 0x00037c4f... (21 %)
+Writing at 0x0003df06... (25 %)
+Writing at 0x00044d0c... (28 %)
+Writing at 0x0004ca0b... (32 %)
+Writing at 0x000540cb... (35 %)
+Writing at 0x0005b3c2... (39 %)
+Writing at 0x00062240... (42 %)
+Writing at 0x000689f4... (46 %)
+Writing at 0x0006ea33... (50 %)
+Writing at 0x00074c52... (53 %)
+Writing at 0x0007b006... (57 %)
+Writing at 0x000813ce... (60 %)
+Writing at 0x00087282... (64 %)
+Writing at 0x0008d636... (67 %)
+Writing at 0x00092df0... (71 %)
+Writing at 0x00098498... (75 %)
+Writing at 0x0009f1e6... (78 %)
+Writing at 0x000a6311... (82 %)
+Writing at 0x000acd85... (85 %)
+Writing at 0x000b3028... (89 %)
+Writing at 0x000b93ec... (92 %)
+Writing at 0x000bf7fb... (96 %)
+Writing at 0x000c6a40... (100 %)
+Wrote 759600 bytes (446671 compressed) at 0x00010000 in 5.7 seconds (effective 1074.9 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

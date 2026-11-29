@@ -1,0 +1,15 @@
+item,result
+Dataset,"169 EMG recordings, 58 healthy participants, 3 speeds"
+Sampling frequency (verified),16.0494 Hz MAV (dt = 62.3 ms)
+Channels,"CH1 R-TA = R TIBIALIS ANTERIOR, CH2 R-GM = R GASTROCNEMIUS MEDIAL HEAD, CH3 L-TA = L TIBIALIS ANTERIOR"
+Excluded by quality rule,"S53_0.5, S53_0.75, S53_1.0"
+Normalisation,"ln(MAV / mean of first 20 s), per recording & channel"
+Window,"32 samples (1.994 s), 75% overlap, 19461 windows"
+Split (participants),dev 48 (5-fold CV) / test 9
+Model,"Conv1D(8 filters, k=5, s=2) -> Conv1D(16 filters, k=5, s=2) -> Flatten -> Dense(8) -> Dense(128) -> Reshape -> Conv1DTranspose(8 filters, k=5, s=2) -> Conv1DTranspose(3 filters, k=5, s=2) - 3,739 params"
+Training,"150 epochs, final model 131.1 s; CV held-out MSE 0.1573 ± 0.0219 (train 0.1406)"
+Threshold (float / int8),0.5470 / 0.5468
+"Healthy FPR, test participants (float / int8)",0.0% / 0.0% of windows
+INT8 model size,14.9 KB (float32: 20.8 KB)
+float vs int8 decision agreement,100.0%
+TFLite-Micro ops,"CONV_2D, FULLY_CONNECTED, RESHAPE, TRANSPOSE_CONV"

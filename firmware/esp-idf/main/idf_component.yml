@@ -1,0 +1,5 @@
+## ESP Component Manager dependencies (downloaded automatically by idf.py)
+dependencies:
+  idf: ">=5.1"
+  # TensorFlow Lite Micro for ESP32 targets (pinned for reproducibility)
+  espressif/esp-tflite-micro: "==1.4.3"
